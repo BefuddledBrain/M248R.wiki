@@ -1,17 +1,3 @@
----
-title: 'M248: Binomial Distribution'
-author: "David Thomas"
-date: "05/11/2020"
-output: html_document
-fontsize: 11pt
----
-
-```{r setup, include=FALSE}
-knitr::opts_chunk$set(echo = TRUE, message = FALSE, warning = FALSE)
-```
-
-\(~\)
-
 In the unlikely event that someone reads this, please feel free to point out errors or suggest improvements. I'm so new to coding that I have probably overlooked major statistical flaws in my preoccupation with persuading my code to produce some output ... any kind of output at all!
 
 The binomial distribution is a discrete probability distribution, which describes the outcome of a sequence of \(n\) independent Bernoulli trials in an experiment. Each trial has only two outcomes, designated either success (1) or failure (0), or vice versa. If the probability of a successful trial is \(p\), then the probability of having \(x\) successful outcomes in an experiment of \(n\) independent trials is given by:
